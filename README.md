@@ -1,30 +1,33 @@
-# React + TypeScript + Vite
+# Accredian — Refer & Earn Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React-based landing page for the Accredian Refer & Earn program. Users can refer friends to online courses and earn rewards.
 
-Currently, two official plugins are available:
+## Quick Start
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend updating the configuration to enable type aware lint rules:
-
-- Configure the top-level `parserOptions` property like this:
-
-```js
-export default {
-  // other rules...
-  parserOptions: {
-    ecmaVersion: 'latest',
-    sourceType: 'module',
-    project: ['./tsconfig.json', './tsconfig.node.json', './tsconfig.app.json'],
-    tsconfigRootDir: __dirname,
-  },
-}
+```bash
+npm install
+cp .env.sample .env   # Set VITE_BASE_URL (default: http://localhost:3000)
+npm run dev
 ```
 
-- Replace `plugin:@typescript-eslint/recommended` to `plugin:@typescript-eslint/recommended-type-checked` or `plugin:@typescript-eslint/strict-type-checked`
-- Optionally add `plugin:@typescript-eslint/stylistic-type-checked`
-- Install [eslint-plugin-react](https://github.com/jsx-eslint/eslint-plugin-react) and add `plugin:react/recommended` & `plugin:react/jsx-runtime` to the `extends` list
+## Available Scripts
+
+| Command             | Description              |
+| ------------------- | ------------------------ |
+| `npm run dev`       | Start development server |
+| `npm run build`     | Production build         |
+| `npm run preview`   | Preview production build |
+| `npm run lint`      | Run ESLint               |
+
+## Tech Stack
+
+React 18 · TypeScript · Vite · Tailwind CSS · react-hook-form
+
+## Documentation
+
+- [`FRONTEND.md`](./FRONTEND.md) — Detailed frontend architecture and component documentation
+- [`REFERRAL_WORKFLOW.md`](./REFERRAL_WORKFLOW.md) — End-to-end referral process documentation
+
+## Related Repositories
+
+- [accredian-backend-task](https://github.com/synntx/Accredian-Backend-task) — Backend API (Express + Prisma + MySQL)
